@@ -1,5 +1,9 @@
 # Awesome Cosmos AI Agents
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank, a tall robot at a brass wheel and a silver fox look out over an observatory at sunset">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/frankxai/awesome-cosmos-ai-agents?style=flat)](https://github.com/frankxai/awesome-cosmos-ai-agents) [![Last commit](https://img.shields.io/github/last-commit/frankxai/awesome-cosmos-ai-agents?style=flat)](https://github.com/frankxai/awesome-cosmos-ai-agents/commits/main)
 
 > Web-first resources for astronomy, astrodynamics, mission-data exploration, and scientifically grounded agent workflows.
@@ -91,3 +95,5 @@ This monthly pulse queried GitHub repository metadata on **2026-08-03** for iden
 [CC0 1.0](LICENSE) — dedicated to the public domain.
 
 Maintained as independent, web-first curation by FrankX. Last research pulse: **2026-08-30**.
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
