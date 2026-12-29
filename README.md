@@ -1,5 +1,9 @@
 # Awesome Cosmos AI Agents
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank, a tall robot at a brass wheel and a silver fox look out over an observatory at sunset">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/frankxai/awesome-cosmos-ai-agents?style=flat)](https://github.com/frankxai/awesome-cosmos-ai-agents) [![Last commit](https://img.shields.io/github/last-commit/frankxai/awesome-cosmos-ai-agents?style=flat)](https://github.com/frankxai/awesome-cosmos-ai-agents/commits/main)
 
 > Web-first resources for astronomy, astrodynamics, mission-data exploration, and scientifically grounded agent workflows.
